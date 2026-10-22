@@ -1,0 +1,16 @@
+resource_or_action,ADMIN,HR,MANAGER,EMPLOYEE,justification
+View own profile,YES,YES,YES,YES,Standard self-service entitlement for all verified employees.
+View any employee profile,YES,YES,NO,NO,Restricted to HR operations and Admin provisioning; managers only see direct report team summaries.
+View own payslip,YES,YES,YES,YES,Basic statutory right to inspect personal monthly compensation breakdown.
+View any payslip,NO,YES,NO,NO,Restricted to HR/Payroll administrators processing claims; Admin denied to prevent privilege abuse.
+View any salary or pay band,NO,YES,NO,NO,Strict confidentiality barrier; only HR compensation leads require visibility into organization-wide pay bands.
+Approve leave for own team,NO,NO,YES,NO,Direct line managers evaluate operational capacity and grant operational leave approvals.
+Run payroll,NO,YES,NO,NO,HR/Payroll specialist executes monthly batch pay runs; denied to all other roles.
+Approve payroll run,YES,NO,NO,NO,Dual-control separation of duties: Admin/Executive signs off on the pay run drafted by HR.
+Export full payroll,NO,YES,NO,NO,Strict egress boundary: restricted to HR Finance export with mandatory justification logging.
+Post or edit ledger entries,NO,NO,NO,NO,Separation of duties: payroll and HR users cannot mutate financial general ledgers directly.
+View financial reports,YES,NO,NO,NO,Restricted to Executive/Admin roles for quarterly financial and corporate governance review.
+Create or disable user accounts,YES,NO,NO,NO,Solely delegated to IT/Identity Admins under strict ticketed onboarding/offboarding workflows.
+Change user roles,YES,NO,NO,NO,Identity governance function restricted to Super Admins to block privilege escalation.
+View audit logs,YES,NO,NO,NO,Auditors and Admins review tamper-evident system access and authentication event streams.
+Use AI attrition insights,NO,YES,YES,NO,HR and team managers utilize retention and flight-risk analytics to plan workforce support.
