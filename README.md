@@ -126,3 +126,5 @@ graph LR
 1. **Dynamic Vulnerability Assessment:** Execute targeted black-box and grey-box security tests against the local Juice Shop and DVWA instances.
 2. **STRIDE Threat Validation:** Actively simulate the top-ranked threats (IDOR/BOLA on salary endpoints and injection flaws) to capture live attack payloads.
 3. **Defensive Patching & SIEM Rules:** Author code-level input validation fixes and craft custom detection rules for reverse proxy and SIEM log monitoring.
+## Disclaimer
+All employee names, compensation records, tax numbers, and accounts used across this repository are entirely fictional and generated strictly for academic and security evaluation purposes.
