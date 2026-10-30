@@ -1,16 +1,16 @@
-resource_or_action,ADMIN,HR,MANAGER,EMPLOYEE,justification
-View own profile,YES,YES,YES,YES,Standard self-service entitlement for all verified employees.
-View any employee profile,YES,YES,NO,NO,Restricted to HR operations and Admin provisioning; managers only see direct report team summaries.
-View own payslip,YES,YES,YES,YES,Basic statutory right to inspect personal monthly compensation breakdown.
-View any payslip,NO,YES,NO,NO,Restricted to HR/Payroll administrators processing claims; Admin denied to prevent privilege abuse.
-View any salary or pay band,NO,YES,NO,NO,Strict confidentiality barrier; only HR compensation leads require visibility into organization-wide pay bands.
-Approve leave for own team,NO,NO,YES,NO,Direct line managers evaluate operational capacity and grant operational leave approvals.
-Run payroll,NO,YES,NO,NO,HR/Payroll specialist executes monthly batch pay runs; denied to all other roles.
-Approve payroll run,YES,NO,NO,NO,Dual-control separation of duties: Admin/Executive signs off on the pay run drafted by HR.
-Export full payroll,NO,YES,NO,NO,Strict egress boundary: restricted to HR Finance export with mandatory justification logging.
-Post or edit ledger entries,NO,NO,NO,NO,Separation of duties: payroll and HR users cannot mutate financial general ledgers directly.
-View financial reports,YES,NO,NO,NO,Restricted to Executive/Admin roles for quarterly financial and corporate governance review.
-Create or disable user accounts,YES,NO,NO,NO,Solely delegated to IT/Identity Admins under strict ticketed onboarding/offboarding workflows.
-Change user roles,YES,NO,NO,NO,Identity governance function restricted to Super Admins to block privilege escalation.
-View audit logs,YES,NO,NO,NO,Auditors and Admins review tamper-evident system access and authentication event streams.
-Use AI attrition insights,NO,YES,YES,NO,HR and team managers utilize retention and flight-risk analytics to plan workforce support.
+resource_action,ADMIN,HR,MANAGER,EMPLOYEE,justification_for_yes
+view_employee_profile,Yes,Yes,Own only,Own only,"ADMIN: Account provisioning and lifecycle support; HR: Workforce management and compliance records."
+edit_employee_profile,No,Yes,No,Own only,"HR: Statutory record maintenance and onboarding updates; Employee: Permitted to edit personal contact details only."
+view_payslip_compensation,No,Yes,Own only,Own only,"HR: Payroll calculation and dispute resolution; Manager & Employee: Restricted strictly to own compensation statements."
+create_payroll_batch,No,Yes,No,No,"HR: Operational task of calculating gross-to-net pay runs from approved timesheets."
+approve_payroll_batch,Yes,No,No,No,"ADMIN: Executive fiduciary oversight; dual-control sign-off separating authorization from creation."
+export_full_payroll,No,Yes,No,No,"HR: Authorized transmission of encrypted salary batches to banking payment partner."
+approve_leave,No,No,Yes,No,"MANAGER: Line manager operational evaluation of team capacity and roster management."
+post_ledger_entries,No,No,No,No,"Zero-trust rule: Neither HR nor IAM Admin has direct database general ledger mutation rights."
+view_financial_reports,Yes,No,No,No,"ADMIN: Executive quarterly reporting, budget auditing, and corporate governance review."
+manage_user_accounts,Yes,No,No,No,"ADMIN: Solely delegated to identity administrators for onboarding, suspension, and de-provisioning."
+assign_security_roles,Yes,No,No,No,"ADMIN: Security administration restricted to prevent unauthorized privilege escalation."
+view_audit_logs,Yes,No,No,No,"ADMIN: Incident response triage, SOC forensics, and compliance verification."
+delete_audit_logs,No,No,No,No,"Zero-trust rule: Audit streams are write-once append-only (WORM); deletion is denied to all roles."
+use_attrition_insights,No,Yes,Yes,No,"HR & MANAGER: Strategic workforce retention planning and team flight-risk mitigation."
+access_terminal_ssh,Yes,No,No,No,"ADMIN: Secure shell server infrastructure maintenance and container host operations."
