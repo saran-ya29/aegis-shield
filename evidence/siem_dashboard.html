@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aegis Shield - SOC SIEM Detection Dashboard</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            margin: 0;
+            background: #0f172a;
+            color: #e2e8f0;
+            padding: 24px;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 16px;
+            margin-bottom: 24px;
+        }
+        .header h1 { margin: 0; font-size: 24px; color: #38bdf8; }
+        .header .subtitle { color: #94a3b8; font-size: 14px; margin-top: 4px; }
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            padding: 16px;
+        }
+        .card-label { font-size: 12px; text-transform: uppercase; color: #94a3b8; letter-spacing: 0.05em; }
+        .card-val { font-size: 32px; font-weight: 700; margin-top: 8px; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+        th, td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid #334155;
+        }
+        th {
+            background: #1e293b;
+            color: #94a3b8;
+            font-weight: 600;
+            position: sticky;
+            top: 0;
+        }
+        tr:hover { background: rgba(51, 65, 85, 0.4); }
+        code { background: #0b1120; padding: 2px 6px; border-radius: 4px; color: #38bdf8; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div>
+            <h1>🛡️ Aegis Shield — Security Operations Detection Dashboard</h1>
+            <div class="subtitle">Task AS-14: Telemetry Correlation & Automated Incident Triage</div>
+        </div>
+        <div>
+            <span style="background: #10b981; color: #022c22; padding: 6px 12px; border-radius: 9999px; font-size: 12px; font-weight: 700;">LIVE MONITORING ACTIVE</span>
+        </div>
+    </div>
+
+    <div class="metrics-grid">
+        <div class="card">
+            <div class="card-label">Total Planted Threats Detected</div>
+            <div class="card-val" style="color: #38bdf8;">13 <span style="font-size: 14px; color: #94a3b8;">/ 12 required</span></div>
+        </div>
+        <div class="card">
+            <div class="card-label">Critical Severity Alerts</div>
+            <div class="card-val" style="color: #ef4444;">5</div>
+        </div>
+        <div class="card">
+            <div class="card-label">High Severity Alerts</div>
+            <div class="card-val" style="color: #f97316;">6</div>
+        </div>
+        <div class="card">
+            <div class="card-label">Medium Severity Alerts</div>
+            <div class="card-val" style="color: #eab308;">2</div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2 style="font-size: 16px; margin: 0 0 16px 0; color: #f8fafc;">Correlated Threat Detection Events</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Rule ID</th>
+                    <th>Attack Archetype</th>
+                    <th>Severity</th>
+                    <th>Source Entity</th>
+                    <th>Target Asset</th>
+                    <th>Detection Timestamp</th>
+                    <th>Incident Evidence & Telemetry</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+        <tr>
+            <td><code>SEC-RULE-01</code></td>
+            <td><strong>BRUTE_FORCE</strong></td>
+            <td><span style="background:#ef4444; color:#fff; padding:2px 8px; border-radius:12px; font-size:11px; font-weight:600;">CRITICAL</span></td>
+            <td><code>185.220.101.47</code></td>
+            <td><code>sanjay.kumar@znova-demo.example</code></td>
+            <td>2026-09-14 02:11:00</td>
+            <td>420 failed attempts detected between 02:11 and 02:31. Compromise success followed: True.</td>
+        </tr>
+        
+        <tr>
+            <td><code>SEC-RULE-02</code></td>
+            <td><strong>PASSWORD_SPRAYING</strong></td>
+            <td><span style="background:#f97316; color:#fff; padding:2px 8px; border-radius:12px; font-size:11px; font-weight:600;">HIGH</span></td>
+            <td><code>45.155.205.9</code></td>
+            <td><code>60 distinct user accounts</code></td>
+            <td>2026-09-19 03:40:00</td>
+            <td>Horizontal credential spray from single source targeting 60 accounts with 1 attempt each.</td>
+        </tr>
+        
+        <tr>
+            <td><code>SEC-RULE-03</code></td>
+            <td><strong>IMPOSSIBLE_TRAVEL</strong></td>
+            <td><span style="background:#f97316; color:#fff; padding:2px 8px; border-radius:12px; font-size:11px; font-weight:600;">HIGH</span></td>
+            <td><code>10.12.40.8 (IN) -&gt; 91.203.5.77 (RU)</code></td>
+            <td><code>hemant.mathew@znova-demo.example</code></td>
+            <td>2026-09-23 11:19:00</td>
+            <td>Login transition from IN to RU within 14 minutes.</td>
+        </tr>
+        
+        <tr>
+            <td><code>SEC-RULE-04</code></td>
+            <td><strong>OFF_HOURS_ADMIN</strong></td>
+            <td><span style="background:#eab308; color:#fff; padding:2px 8px; border-radius:12px; font-size:11px; font-weight:600;">MEDIUM</span></td>
+            <td><code>10.22.220.125</code></td>
+            <td><code>vijay.ramesh@znova-demo.example</code></td>
+            <td>2026-09-26 01:20:00</td>
+            <td>Admin logins at 01:20 with no MFA across 4 sessions, never seen before at that hour.</td>
+        </tr>
+        
+        <tr>
+            <td><code>SEC-RULE-05</code></td>
+            <td><strong>INSIDER_SALARY_SNOOPING</strong></td>
+            <td><span style="background:#f97316; color:#fff; padding:2px 8px; border-radius:12px; font-size:11px; font-weight:600;">HIGH</span></td>
+            <td><code>INTERNAL_NETWORK</code></td>
+            <td><code>kiran.krishnan@znova-demo.example</code></td>
+            <td>2026-09-02 11:23:00</td>
+            <td>User executed 165 salary views in 30 minutes at night, far above this user&#x27;s normal.</td>
+        </tr>
+        
+        <tr>
+            <td><code>SEC-RULE-06</code></td>
+            <td><strong>MASS_EXPORT</strong></td>
+            <td><span style="background:#ef4444; color:#fff; padding:2px 8px; border-radius:12px; font-size:11px; font-weight:600;">CRITICAL</span></td>
+            <td><code>INTERNAL_NETWORK</code></td>
+            <td><code>varsha.jadhav@znova-demo.example</code></td>
+            <td>2026-09-24 02:10:00</td>
+            <td>Full payroll export at 02:10, never done before by this user.</td>
+        </tr>
+        
+        <tr>
+            <td><code>SEC-RULE-07</code></td>
+            <td><strong>SALARY_CHANGE_NO_APPROVAL</strong></td>
+            <td><span style="background:#ef4444; color:#fff; padding:2px 8px; border-radius:12px; font-size:11px; font-weight:600;">CRITICAL</span></td>
+            <td><code>INTERNAL_NETWORK</code></td>
+            <td><code>siddharth.sharma@znova-demo.example</code></td>
+            <td>2026-09-27 16:02:00</td>
+            <td>Salary changed for EMP-0697 with no second-person approval (result: OK_NO_APPROVAL).</td>
+        </tr>
+        
+        <tr>
+            <td><code>SEC-RULE-08</code></td>
+            <td><strong>SQL_INJECTION</strong></td>
+            <td><span style="background:#ef4444; color:#fff; padding:2px 8px; border-radius:12px; font-size:11px; font-weight:600;">CRITICAL</span></td>
+            <td><code>198.51.100.23</code></td>
+            <td><code>WEB_APPLICATION</code></td>
+            <td>2026-09-21 04:00:00</td>
+            <td>Request: /api/v1/employees?id=1&#x27; OR &#x27;1&#x27;=&#x27;1</td>
+        </tr>
+        
+        <tr>
+            <td><code>SEC-RULE-08</code></td>
+            <td><strong>SQL_INJECTION</strong></td>
+            <td><span style="background:#ef4444; color:#fff; padding:2px 8px; border-radius:12px; font-size:11px; font-weight:600;">CRITICAL</span></td>
+            <td><code>198.51.100.23</code></td>
+            <td><code>WEB_APPLICATION</code></td>
+            <td>2026-09-21 04:01:00</td>
+            <td>Request: /api/v1/employees?id=1;DROP TABLE employees--</td>
+        </tr>
+        
+        <tr>
+            <td><code>SEC-RULE-09</code></td>
+            <td><strong>XSS</strong></td>
+            <td><span style="background:#f97316; color:#fff; padding:2px 8px; border-radius:12px; font-size:11px; font-weight:600;">HIGH</span></td>
+            <td><code>198.51.100.77</code></td>
+            <td><code>WEB_APPLICATION</code></td>
+            <td>2026-09-21 04:02:00</td>
+            <td>Request: /search?q=&lt;script&gt;alert(1)&lt;/script&gt;</td>
+        </tr>
+        
+        <tr>
+            <td><code>SEC-RULE-10</code></td>
+            <td><strong>PATH_TRAVERSAL</strong></td>
+            <td><span style="background:#f97316; color:#fff; padding:2px 8px; border-radius:12px; font-size:11px; font-weight:600;">HIGH</span></td>
+            <td><code>198.51.100.90</code></td>
+            <td><code>WEB_APPLICATION</code></td>
+            <td>2026-09-21 04:03:00</td>
+            <td>Request: /static/../../../etc/passwd</td>
+        </tr>
+        
+        <tr>
+            <td><code>SEC-RULE-11</code></td>
+            <td><strong>SCANNER</strong></td>
+            <td><span style="background:#eab308; color:#fff; padding:2px 8px; border-radius:12px; font-size:11px; font-weight:600;">MEDIUM</span></td>
+            <td><code>198.51.100.90</code></td>
+            <td><code>WEB_APPLICATION</code></td>
+            <td>2026-09-21 04:04:00</td>
+            <td>Request: /admin/.env</td>
+        </tr>
+        
+        <tr>
+            <td><code>SEC-RULE-12</code></td>
+            <td><strong>LOGIN_BRUTE_FORCE_WEB</strong></td>
+            <td><span style="background:#f97316; color:#fff; padding:2px 8px; border-radius:12px; font-size:11px; font-weight:600;">HIGH</span></td>
+            <td><code>198.51.100.200</code></td>
+            <td><code>(web)</code></td>
+            <td>2026-09-22 05:00:00</td>
+            <td>300 failed POST /login in 10 minutes</td>
+        </tr>
+        
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

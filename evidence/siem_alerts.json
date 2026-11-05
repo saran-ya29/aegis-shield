@@ -1,0 +1,119 @@
+[
+  {
+    "rule_id": "SEC-RULE-01",
+    "attack_type": "BRUTE_FORCE",
+    "severity": "CRITICAL",
+    "source": "185.220.101.47",
+    "target": "sanjay.kumar@znova-demo.example",
+    "timestamp": "2026-09-14 02:11:00",
+    "details": "420 failed attempts detected between 02:11 and 02:31. Compromise success followed: True."
+  },
+  {
+    "rule_id": "SEC-RULE-02",
+    "attack_type": "PASSWORD_SPRAYING",
+    "severity": "HIGH",
+    "source": "45.155.205.9",
+    "target": "60 distinct user accounts",
+    "timestamp": "2026-09-19 03:40:00",
+    "details": "Horizontal credential spray from single source targeting 60 accounts with 1 attempt each."
+  },
+  {
+    "rule_id": "SEC-RULE-03",
+    "attack_type": "IMPOSSIBLE_TRAVEL",
+    "severity": "HIGH",
+    "source": "10.12.40.8 (IN) -> 91.203.5.77 (RU)",
+    "target": "hemant.mathew@znova-demo.example",
+    "timestamp": "2026-09-23 11:19:00",
+    "details": "Login transition from IN to RU within 14 minutes."
+  },
+  {
+    "rule_id": "SEC-RULE-04",
+    "attack_type": "OFF_HOURS_ADMIN",
+    "severity": "MEDIUM",
+    "source": "10.22.220.125",
+    "target": "vijay.ramesh@znova-demo.example",
+    "timestamp": "2026-09-26 01:20:00",
+    "details": "Admin logins at 01:20 with no MFA across 4 sessions, never seen before at that hour."
+  },
+  {
+    "rule_id": "SEC-RULE-05",
+    "attack_type": "INSIDER_SALARY_SNOOPING",
+    "severity": "HIGH",
+    "source": "INTERNAL_NETWORK",
+    "target": "kiran.krishnan@znova-demo.example",
+    "timestamp": "2026-09-02 11:23:00",
+    "details": "User executed 165 salary views in 30 minutes at night, far above this user's normal."
+  },
+  {
+    "rule_id": "SEC-RULE-06",
+    "attack_type": "MASS_EXPORT",
+    "severity": "CRITICAL",
+    "source": "INTERNAL_NETWORK",
+    "target": "varsha.jadhav@znova-demo.example",
+    "timestamp": "2026-09-24 02:10:00",
+    "details": "Full payroll export at 02:10, never done before by this user."
+  },
+  {
+    "rule_id": "SEC-RULE-07",
+    "attack_type": "SALARY_CHANGE_NO_APPROVAL",
+    "severity": "CRITICAL",
+    "source": "INTERNAL_NETWORK",
+    "target": "siddharth.sharma@znova-demo.example",
+    "timestamp": "2026-09-27 16:02:00",
+    "details": "Salary changed for EMP-0697 with no second-person approval (result: OK_NO_APPROVAL)."
+  },
+  {
+    "rule_id": "SEC-RULE-08",
+    "attack_type": "SQL_INJECTION",
+    "severity": "CRITICAL",
+    "source": "198.51.100.23",
+    "target": "WEB_APPLICATION",
+    "timestamp": "2026-09-21 04:00:00",
+    "details": "Request: /api/v1/employees?id=1' OR '1'='1"
+  },
+  {
+    "rule_id": "SEC-RULE-08",
+    "attack_type": "SQL_INJECTION",
+    "severity": "CRITICAL",
+    "source": "198.51.100.23",
+    "target": "WEB_APPLICATION",
+    "timestamp": "2026-09-21 04:01:00",
+    "details": "Request: /api/v1/employees?id=1;DROP TABLE employees--"
+  },
+  {
+    "rule_id": "SEC-RULE-09",
+    "attack_type": "XSS",
+    "severity": "HIGH",
+    "source": "198.51.100.77",
+    "target": "WEB_APPLICATION",
+    "timestamp": "2026-09-21 04:02:00",
+    "details": "Request: /search?q=<script>alert(1)</script>"
+  },
+  {
+    "rule_id": "SEC-RULE-10",
+    "attack_type": "PATH_TRAVERSAL",
+    "severity": "HIGH",
+    "source": "198.51.100.90",
+    "target": "WEB_APPLICATION",
+    "timestamp": "2026-09-21 04:03:00",
+    "details": "Request: /static/../../../etc/passwd"
+  },
+  {
+    "rule_id": "SEC-RULE-11",
+    "attack_type": "SCANNER",
+    "severity": "MEDIUM",
+    "source": "198.51.100.90",
+    "target": "WEB_APPLICATION",
+    "timestamp": "2026-09-21 04:04:00",
+    "details": "Request: /admin/.env"
+  },
+  {
+    "rule_id": "SEC-RULE-12",
+    "attack_type": "LOGIN_BRUTE_FORCE_WEB",
+    "severity": "HIGH",
+    "source": "198.51.100.200",
+    "target": "(web)",
+    "timestamp": "2026-09-22 05:00:00",
+    "details": "300 failed POST /login in 10 minutes"
+  }
+]
