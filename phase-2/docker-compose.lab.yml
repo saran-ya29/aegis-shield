@@ -1,0 +1,21 @@
+# AEGIS LAB: deliberately vulnerable targets. They bind to 127.0.0.1 ONLY, so nothing outside your own computer can reach them.
+# Start:  docker compose -f docker-compose.lab.yml up -d        Stop:  docker compose -f docker-compose.lab.yml down
+# NEVER run these on a public server or a shared/college network.
+services:
+  juice-shop:
+    image: bkimminich/juice-shop
+    ports: ["127.0.0.1:3000:3000"]
+  dvwa:
+    image: ghcr.io/digininja/dvwa:latest
+    ports: ["127.0.0.1:8081:80"]
+    environment: { DB_SERVER: dvwa-db }
+    depends_on: [dvwa-db]
+  dvwa-db:
+    image: mariadb:10
+    environment: { MYSQL_ROOT_PASSWORD: dvwa, MYSQL_DATABASE: dvwa, MYSQL_USER: dvwa, MYSQL_PASSWORD: p@ssw0rd }
+  zap:
+    image: ghcr.io/zaproxy/zaproxy:stable
+    profiles: ["scan"]
+    command: zap-baseline.py -t http://juice-shop:3000 -r /zap/wrk/zap_report.html
+    volumes: ["./reports:/zap/wrk"]
+    depends_on: [juice-shop]
