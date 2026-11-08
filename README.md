@@ -12,7 +12,7 @@ aegis-shield/
 ├── phase-1/
 ├── phase-2/
 ├── phase-3/
-└── phase-4/         # add after completion
+└── phase-4/         
 ```
 
 ### Phase Directory Index
