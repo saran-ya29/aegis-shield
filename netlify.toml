@@ -1,0 +1,6 @@
+[build]
+  command = "pip install -r phase-4/security-hub/requirements.txt && mkdocs build --strict -f phase-4/security-hub/mkdocs.yml"
+  publish = "phase-4/security-hub/site"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
