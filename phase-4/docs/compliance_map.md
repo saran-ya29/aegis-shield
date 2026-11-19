@@ -1,4 +1,4 @@
-# Aegis Shield — Security & Privacy Compliance Map
+# Aegis Shield â€” Security & Privacy Compliance Map
 
 > **Disclaimer:** This compliance mapping is created strictly as a cybersecurity engineering **learning exercise** for the Zenith Nova Technologies Aura Workforce simulation. It does **not** constitute formal legal, regulatory, or compliance advice.
 
@@ -21,4 +21,4 @@
 | **CTL-11** | **SAST & Secrets Scanning (Bandit/Semgrep/Gitleaks)** (Phase 3) | Technological (`8.25` Secure development life cycle) | **Security by Design & Default** (GDPR Art. 25) | `phase-3/docs/code_review_report.md` |
 | **CTL-12** | **SHA-256 Forward Hash-Chained Audit Vault** (Phase 3) | Technological (`8.15` Logging; `8.17` Clock synchronization) | **Demonstrable Accountability & Non-Repudiation** (DPDP Sec. 8(1); GDPR Art. 5(2)) | `phase-3/src/audit_logger.py`, `test_audit_logger.py` |
 | **CTL-13** | **Multi-Source SIEM Correlation & SOC Dashboard** (Phase 3) | Technological (`8.16` Monitoring activities) | **Timely Breach Detection** (DPDP Sec. 8(6); GDPR Art. 33) | `phase-3/src/siem_detector.py`, `siem_dashboard.html` |
-| **CTL-14** | **Incident Response Playbooks & Tabletop Drill** (Phase 3) | Organizational (`5.24`–`5.26` Information security incident management) | **Mandatory Breach Notification (CERT-In 6h / DPDP Board)** (DPDP Sec. 8(6); GDPR Art. 33–34) | `phase-3/docs/incident_response_playbooks.md` |
+| **CTL-14** | **Incident Response Playbooks & Tabletop Drill** (Phase 3) | Organizational (`5.24`â€“`5.26` Information security incident management) | **Mandatory Breach Notification (CERT-In 6h / DPDP Board)** (DPDP Sec. 8(6); GDPR Art. 33â€“34) | `phase-3/docs/incident_response_playbooks.md` |
