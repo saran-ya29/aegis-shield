@@ -9,7 +9,7 @@
 
 ## Executive Posture Overview
 
-Across Phases 1 through 4 of the Aegis Shield engagement, we assessed the **Aura Workforce** HR and payroll platform across data governance, access control, cryptography, application security, and security operations. Testing combined STRIDE threat modeling, 4-role RBAC enforcement, Fernet field-level encryption, OWASP ZAP dynamic scanning, Bandit/Semgrep/Gitleaks static analysis, and a multi-source SIEM correlation pipeline. Primary findings centered on SQL injection, broken object-level authorization (IDOR), repository secret hygiene, insider bulk-export risks, and cross-site scripting (XSS), alongside perimeter header hardening. Tamper-evident SHA-256 audit hash chaining, field-level encryption, and 13 SIEM detection rules are active, while top application vulnerabilities are queued for verified remediation in Sprint 18.
+Across Phases 1 through 4 of the Aegis Shield engagement, we assessed the **Aura Workforce** HR and payroll platform across data governance, access control, cryptography, application security, and security operations. Testing combined STRIDE threat modeling, 4-role RBAC enforcement, Fernet field-level encryption, OWASP ZAP dynamic scanning, Bandit/Semgrep/Gitleaks static analysis, and a multi-source SIEM correlation pipeline. Primary findings centered on SQL injection, broken object-level authorization (IDOR), repository secret hygiene, insider bulk-export risks, and cross-site scripting (XSS), alongside perimeter header hardening. Tamper-evident SHA-256 audit hash chaining, field-level encryption, and 13 SIEM detection rules are active, and all **Top 5 Critical/High findings (`F-01` to `F-05`) have now been remediated and verified closed in Sprint 18** with side-by-side retest evidence.
 
 ---
 
