@@ -23,6 +23,7 @@ nav:
   - Policies & Playbooks: policies.md
   - Monitoring & Detections: monitoring.md
   - Pentest Report & Brief: reports.md
+  - Handover & Awareness: handover.md
 
 markdown_extensions:
   - tables
