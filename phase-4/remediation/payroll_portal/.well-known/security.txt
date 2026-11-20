@@ -1,0 +1,5 @@
+Contact: mailto:security-incident@zenithnova-sim.example
+Expires: 2027-11-20T23:59:59.000Z
+Preferred-Languages: en, ta
+Canonical: https://aegis-shield-90zy.netlify.app/.well-known/security.txt
+Policy: https://aegis-shield-90zy.netlify.app/policies/
