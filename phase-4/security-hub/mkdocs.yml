@@ -1,7 +1,7 @@
 site_name: Aegis Security Hub
 site_description: Security Posture, Risk Register, Policies & Detection Evidence for Aura Workforce
 site_author: Saranya S
-site_url: https://saran-ya29.github.io/aegis-shield/
+site_url: https://aegis-shield-90zy.netlify.app/
 
 theme:
   name: material
@@ -22,6 +22,7 @@ nav:
   - Risk Register & Compliance: risk-register.md
   - Policies & Playbooks: policies.md
   - Monitoring & Detections: monitoring.md
+  - Pentest Report & Brief: reports.md
 
 markdown_extensions:
   - tables
